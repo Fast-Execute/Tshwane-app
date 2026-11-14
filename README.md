@@ -1,7 +1,12 @@
 # Tshwane Bus Fare Points Refill App
 
-> **Project completion: 20% — Prototype in progress**  
-> See [PROJECT_STATUS.md](PROJECT_STATUS.md) for the weighted roadmap, active work, and tracking rules.
+**Project completion: 77%**
+
+```
+[█████████████████████████████░░░░░░░░░] 77%
+```
+
+See [PROJECT_STATUS.md](PROJECT_STATUS.md) for the weighted roadmap, active work, and tracking rules.
 
 A dynamic solution for streamlining bus fare point refilling services and fostering local community connections in Tshwane (Pretoria), South Africa.
 

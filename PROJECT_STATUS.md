@@ -1,5 +1,9 @@
 # Project Status — Tshwane Bus Fare Points Refill App
 
+```
+[█████████████████████████████░░░░░░░░░] 77%
+```
+
 > **Overall completion: 77%**
 >
 > Last reviewed: 17 August 2026  
