@@ -1,0 +1,16 @@
+{
+  "name": "tshwane-bus-points",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobile wrapper for the Tshwane Bus Points web application",
+  "scripts": {
+    "mobile:prepare": "npx cap copy android"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.4.4",
+    "@capacitor/core": "7.4.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.4.4"
+  }
+}
