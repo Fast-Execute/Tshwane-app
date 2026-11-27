@@ -28,7 +28,8 @@ jobs:
       - name: Prepare web bundle
         run: |
           mkdir -p www
-          cp -r index.html login.html register.html dashboard.html PointsRefill.html bus-stops.html css js images manifest.webmanifest sw.js icon-192.svg icon-512.svg www/
+          cp -r index.html login.html register.html dashboard.html PointsRefill.html bus-stops.html css js manifest.webmanifest sw.js icon-192.svg icon-512.svg www/
+          if [ -d images ]; then cp -r images www/; fi
       - name: Add Android project
         run: npx cap add android
       - name: Sync web app
