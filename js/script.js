@@ -195,3 +195,9 @@ function enableNavigation() {
   item.appendChild(link);
   navigation.appendChild(item);
 }
+
+
+// Installable mobile app support.
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
+}
